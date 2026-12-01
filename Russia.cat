@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Russia" id="394c-d2f7-eaec-25b3" battleScribeVersion="2.03" gameSystemId="f347-af68-8218-d8fc" gameSystemRevision="1" library="false" revision="3" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <categoryEntries>
+    <categoryEntry name="Supernatural Being" id="0f70-fedf-3760-b66e" hidden="false">
+      <constraints>
+        <constraint id="33fa-965d-c2f0-d337" field="selections" includeChildForces="false" includeChildSelections="true" percentValue="false" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+    </categoryEntry>
+  </categoryEntries>
+  <entryLinks>
+    <entryLink name="Artillerist" id="d6c0-03fb-d804-d199" collective="false" hidden="false" import="true" targetId="a926-b134-e050-fe94" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="e601-b758-fb2e-7506" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Champion of Faith" id="2704-fdb7-29b8-57f4" collective="false" hidden="false" import="true" targetId="61bb-104c-0968-dd27" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="df31-de66-ab9f-4841" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Dhamphir" id="ff77-15e2-5aee-6998" collective="false" hidden="false" import="true" targetId="b258-0eac-f396-1087" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="e018-3a7d-37cf-dcbd" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+        <categoryLink name="Supernatural Being" id="d16e-995f-aea9-81a3" hidden="false" primary="false" targetId="0f70-fedf-3760-b66e"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Doctor" id="884c-ea9a-ccbf-2648" collective="false" hidden="false" import="true" targetId="91e3-d3b4-f375-2b64" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="29c7-1f56-7caf-f018" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Grenadier" id="85a6-21f6-b63d-1d48" collective="false" hidden="false" import="true" targetId="cc2b-e264-2288-ac0a" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="8a47-45e1-b7fc-a0c6" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Guard" id="2712-a1db-ae98-af3d" collective="false" hidden="false" import="true" targetId="48c7-2ed1-cc2c-874e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="35f0-0f2e-4b3c-fde5" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Heavy Cavalryman" id="39e4-1cd1-29b4-1edc" collective="false" hidden="false" import="true" targetId="4448-c632-3175-7427" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="e1cb-e5b2-b625-bed2" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Highlander" id="1eb9-a1a9-fc81-7617" collective="false" hidden="false" import="true" targetId="0b9e-5179-5759-226b" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="6621-d623-9558-3d4c" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Infantryman" id="fd74-f62e-ab7d-a9c2" collective="false" hidden="false" import="true" targetId="ebdd-e082-edfa-f12c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="cef6-0e6d-70f6-dafb" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Irregular" id="f670-a736-5b1e-f1d5" collective="false" hidden="false" import="true" targetId="da06-c63c-6c01-daf9" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="4df5-1e62-70ab-9e32" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Junior Officer" id="7ac6-e2af-b729-20c6" collective="false" hidden="false" import="true" targetId="8c28-34b0-5150-8657" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="e09a-e024-1c3a-bdbd" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Light Cavalryman" id="88d2-629a-0b1e-e0ac" collective="false" hidden="false" import="true" targetId="a1d9-1d71-8c37-55d3" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="eb18-e649-1e63-84bf" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Marine" id="456e-ea09-1340-2121" collective="false" hidden="false" import="true" targetId="ab10-e59d-ca1e-5e48" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="ada1-d003-48fd-46bc" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Native Scout" id="4d76-178a-c2f4-ad05" collective="false" hidden="false" import="true" targetId="a7f0-b273-9ea7-6838" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="52b0-2c22-4072-9ff9" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Occultist" id="2694-9a99-5a61-d3a6" collective="false" hidden="false" import="true" targetId="f9c5-cc0e-72dd-3532" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="466c-3b21-0406-b767" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Officer" id="6974-2c03-aaa5-4cfa" collective="false" hidden="false" import="true" targetId="c724-1052-55ac-963f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Leader" id="c572-5a74-4f49-a8e6" hidden="false" primary="true" targetId="7f0d-d1d2-fafc-4762"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Rifleman" id="9acb-0356-54fd-04d9" collective="false" hidden="false" import="true" targetId="4f70-03f1-633a-e935" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="3938-a0d4-59f7-85d1" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Sailor" id="2bde-e5c8-26ad-4564" collective="false" hidden="false" import="true" targetId="5bbf-d409-8922-44b6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="96be-1c72-d076-80ff" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Sapper" id="c66d-552a-70a1-cd1f" collective="false" hidden="false" import="true" targetId="e0d4-17a0-ac03-cd46" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="b57a-c211-a5d8-6ca0" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Supernatural Investigator" id="db31-d7d6-5ef1-b95a" collective="false" hidden="false" import="true" targetId="d43c-8ab4-b416-eb51" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="7006-5f50-a392-1c50" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Swordsman" id="655c-ccb2-e1d7-d1e7" collective="false" hidden="false" import="true" targetId="a695-aaea-c7ad-fa71" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="83a9-a14b-eed9-ab7b" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Tactician" id="f8b2-c0ad-aec8-af49" collective="false" hidden="false" import="true" targetId="16b6-79a8-e5f7-a126" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="5561-1357-0749-65ed" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Veteran Hunter" id="7b40-c55a-3d9b-68d9" collective="false" hidden="false" import="true" targetId="71a6-dc78-ab82-36de" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="d620-02bb-7448-e8c5" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Vivandiere" id="5ec3-da85-6b1d-f47f" collective="false" hidden="false" import="true" targetId="7179-86a4-a2b8-f3fa" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="fec4-92d1-e5f7-f7b2" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Werebear" id="c937-16e9-9760-260a" collective="false" hidden="false" import="true" targetId="4a9d-555c-bab7-b500" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="e8bd-4132-5a6d-5178" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+        <categoryLink name="Supernatural Being" id="f17b-4dad-dc6f-9d3a" hidden="false" primary="false" targetId="0f70-fedf-3760-b66e"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Coachman" id="7854-f239-65a1-20d8" collective="false" hidden="false" import="true" targetId="7685-6906-1006-f7c1" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="8f0b-f359-31d1-5edf" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Highwayman" id="9e8d-88ad-7e64-9333" collective="false" hidden="false" import="true" targetId="2b0f-49c8-cec0-1e7b" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="49aa-51cb-fd10-a6b3" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Woodsman" id="c338-3396-5ee2-ba84" collective="false" hidden="false" import="true" targetId="2aaf-a6a2-8365-f88b" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="b023-7242-3572-0e4e" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Bedouin Raider" id="f39f-6c59-427e-2800" collective="false" hidden="false" import="true" targetId="8733-e806-b194-b6fc" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="2ee4-2e2e-e16e-9916" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Discovery Serviceman" id="b2a1-9e45-deed-500f" collective="false" hidden="false" import="true" targetId="896e-7b40-4801-2f05" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="d80a-d5c4-d446-a98d" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Egyptian Conscript" id="f844-36e3-d025-a8e0" collective="false" hidden="false" import="true" targetId="20a1-d9de-8db6-670f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="bfdc-bb10-cf47-60b7" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Follower of the Old Gods" id="4817-5218-1735-78d0" collective="false" hidden="false" import="true" targetId="3119-64e9-2664-4a75" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="2615-5b61-0d1a-f41c" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Janissary" id="d58f-46dc-c87d-7288" collective="false" hidden="false" import="true" targetId="c894-7a77-270f-ee4f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="07bb-bc5c-7128-8a90" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Knight Hospitaller" id="3210-544a-6fb7-424b" collective="false" hidden="false" import="true" targetId="2ae4-1fa9-74a4-7b31" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="d546-5561-daea-d6f9" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Loup Garou" id="450b-9f9f-9eec-77ad" collective="false" hidden="false" import="true" targetId="3e3a-c786-528c-2b34" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="6500-8a6d-6cad-3e29" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+        <categoryLink name="Supernatural Being" id="84ae-610e-ebdb-305d" hidden="false" primary="false" targetId="0f70-fedf-3760-b66e"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Mameluke" id="969e-87a4-92f6-0c54" collective="false" hidden="false" import="true" targetId="9e5e-dc5f-ebdd-d7f8" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="12d1-282b-7c6a-408f" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Provincial Soldier" id="dff9-fbf2-cd4f-4d8d" hidden="false" import="true" targetId="c004-ab7d-1618-f9eb" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="27c0-fbb3-d486-e5ec" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Light Infantryman" id="be99-e459-6193-11ae" hidden="false" import="true" targetId="3083-010b-bc14-c22d" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="bb34-e318-bc19-ea1c" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Conscript" id="4dc6-d10a-d032-2a90" hidden="false" import="true" targetId="89aa-4808-5814-2663" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="3f63-d5de-f260-e1f1" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Agent Provocateur" id="ad84-9917-243f-4803" hidden="false" import="true" targetId="56e8-63bd-e221-4431" type="selectionEntry"/>
+    <entryLink name="Bow Street Runner" id="61ed-5332-336f-27d5" hidden="false" import="true" targetId="4701-e6d3-c9d3-85a7" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="9520-126b-455a-a4da" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Calabrian Clergyman" id="2034-90bb-0bdd-f1d2" hidden="false" import="true" targetId="df21-c57a-aea7-f4eb" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="2488-c6af-b353-1dd0" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Lupo Mannaro (Calabrian Werewolf)" id="c251-08e7-4869-e525" hidden="false" import="true" targetId="bc95-6d53-b82a-6167" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="3516-18ca-dd50-f4ee" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Mercenary" id="266e-8025-ef0e-495a" hidden="false" import="true" targetId="686a-1670-ab00-fc7f" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="43f5-abcc-c4fc-f8f5" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <costs>
+        <cost name=" Pts" typeId="7573-df2a-2bd0-f646" value="30"/>
+      </costs>
+    </entryLink>
+    <entryLink name="Velite" id="e446-dcb4-b0fe-8311" hidden="false" import="true" targetId="58df-436c-68b3-017b" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="ce15-39d3-e65e-0bb5" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Voltigeur" id="faab-9edb-ff20-6f80" hidden="false" import="true" targetId="59a5-3a75-86e4-3a81" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="de76-3dd8-c7c0-46fa" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Voyageur" id="aad2-9c04-564b-91d4" collective="false" hidden="false" import="true" targetId="2a89-268a-b0f9-c25c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="7bb3-b75c-cf2c-77cd" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+      <modifiers>
+        <modifier field="7573-df2a-2bd0-f646" type="increment" value="8"/>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Alchemist" id="12cf-42be-2b83-f550" hidden="false" import="true" targetId="4d04-7a98-75d4-2972" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="e8f6-63db-9610-ebb5" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Vatican Agent" id="778d-2dba-1e96-5475" hidden="false" import="true" targetId="2553-0bc7-ae25-b6d9" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="b127-61b8-6a88-dffc" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Assassin" id="a491-11fe-ee41-9c6b" hidden="false" import="true" targetId="3ebd-25d8-c4b8-2782" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="8a04-a51a-2cdf-2a96" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Congregant" id="06a7-bd87-3f87-2a33" hidden="false" import="true" targetId="1cf5-3d4f-18e2-34f3" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="38f3-17e1-f006-0926" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Gendarme" id="9bb9-8456-910a-cfb8" hidden="false" import="true" targetId="c12b-aac2-afb8-cb64" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="3a5b-250b-67d8-0467" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Gondolier" id="81bd-2969-eb67-7798" hidden="false" import="true" targetId="825b-73b3-9d1b-829c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="78b8-5ff9-3bf2-872a" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Local Guide" id="d3d6-e694-8457-5716" hidden="false" import="true" targetId="f472-2423-a736-f588" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Core" id="5d01-afd7-006e-c845" hidden="false" primary="true" targetId="84f4-27ba-0901-7f9b"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink name="Swiss Guardsmen" id="3d57-5a9e-e6e0-edc2" hidden="false" import="true" targetId="f228-5bb7-bf4a-42eb" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Ally" id="b435-f11c-5ba3-24dd" hidden="false" primary="true" targetId="df4a-c929-4c6c-bfe6"/>
+      </categoryLinks>
+    </entryLink>
+  </entryLinks>
+</catalogue>
